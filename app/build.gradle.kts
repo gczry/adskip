@@ -4,7 +4,8 @@ plugins {
 
 android {
     namespace = "com.dafeiyu.adskip"
-    compileSdk = 34
+        compileSdk = 37
+    buildToolsVersion = "36.0.0"
 
     defaultConfig {
         applicationId = "com.dafeiyu.adskip"
