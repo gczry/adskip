@@ -9,7 +9,8 @@ android {
     defaultConfig {
         applicationId = "com.dafeiyu.adskip"
         minSdk = 24
-        targetSdk = 34
+            compileSdk = 37
+    buildToolsVersion = "36.0.0"
         versionCode = 1
         versionName = "1.0"
     }
