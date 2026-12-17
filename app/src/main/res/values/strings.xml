@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">鲸鲸跳过</string>
+    <string name="service_desc">在前台应用刚启动的几秒内，自动寻找并点击屏幕上的“跳过 / Skip”按钮，用来跳过开屏广告。</string>
+    <string name="home_desc">原理：用无障碍服务在应用刚启动的几秒内，找到屏幕上写着“跳过 / Skip”的按钮并替你点掉。所有判断都在手机上完成，不上传数据。\n\n开启步骤：1）点下面按钮进入无障碍设置；2）找到“鲸鲸跳过”并打开；3）回到这里确认状态变成「已开启」。\n\n提示：部分手机需要在最近任务里锁定本 App、允许自启动，否则服务可能被系统回收。</string>
+</resources>
